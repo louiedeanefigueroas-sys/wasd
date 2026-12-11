@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+.listNav {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: #eceaea;
+}
+.nav a { 
+    padding: 2px;
+    flex: 1;
+    text-decoration: none;
+    color: #000;
+    border-right: 1px solid #ccc;
+    font-family: cursive;
+}
+.contain1 {
+    border: 1px solid #ccc;
+    
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+    display: flex;
+}
+
+.logo {
+    padding: 10px;
+}
+.logo-text {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: cursive;
+   justify-self: center;
+    align-self: center;
+}
+.list{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+}
+li { 
+    padding: 10px;
+    flex: 1;
+    width: 100%; 
+    list-style-type:none; 
+    display:inline; 
+} 
+.card{
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 300px;
+    height: 300px;
+    align-self: center;
+    justify-content: center;
+}
+.contain1 {
+    border: 7px solid #ccc;
+    justify-content: center;
+    background: url(https://scontent.fceb1-2.fna.fbcdn.net/v/t39.30808-6/822851255_122116706781417947_8182431693446325721_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1154&ctp=s2048x1154&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeG-yTETjtUePjkZ_yTlZyrKl0Fi8FqdVYeXQWLwWp1Vh2cU7Rpa3vNCRBL9oH7QOc2HMRB2M1ZEKV3Ka2tJaix9&_nc_ohc=NAAFaExG9EcQ7kNvwEv0LsF&_nc_oc=Adpxax-eZXzBU4y59awYOigsmopXw6evGsTWB7hciUzKtKcZo2T9_Pksaqb-YcbAjG0&_nc_zt=23&_nc_ht=scontent.fceb1-2.fna&_nc_gid=bGj_jc4YF8m2yFW5O8vYoA&_nc_ss=7b3a8&oh=00_AQXvYbcQe643PfQIyMaBEHtNlJs90D32dxlzgEZ3UpzJxg&oe=6B21638B) no-repeat center center;
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.title {
+    color: #fff;
+    text-align: center;
+    font-size: 34px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: cursive;
+    justify-self: center;
+    align-self: center;
+    margin-top: 125px;
+}
+.desc {
+    color: #fff;
+    text-align: center;
+    font-size: 22px;
+    font-family: cursive;
+   justify-self: center;
+    align-self: center;
+}
+.contain2 {
+   padding: 20px 40px;
+}
+.hero{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px 24px;    
+}
+.best-img1, .best-img2, .best-img3 {
+    height: auto;
+    width: 240px;
+    max-width: fit-content;
+    max-height: fit-content;
+    display: block;
+}
+.Im1 {
+     height: auto;
+    width: 240px;
+    max-width: fit-content;
+    max-height: fit-content;
+    display: block;
+}
